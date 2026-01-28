@@ -19,7 +19,7 @@ pipeline {
       }
     }
 
-    stage('Login to ECR') {
+    stage('Login to ECR ') {
       steps {
         sh """
           aws ecr get-login-password --region ${AWS_REGION} | \
